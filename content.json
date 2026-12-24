@@ -1,47 +1,34 @@
 {
- "latest": {
-  "id": "9zGvr4IoxGE",
-  "title": "استشهاد السيدة زينب عليها السلام",
-  "by": "السيد علي الشخص",
-  "length": "23:26",
-  "picture": "latest.webp",
-  "clip": "preview.mp4"
- },
- "shorts": [
-  {
-   "id": "uGO127WukeU",
-   "title": "لماذا بكى النبي صلى الله عليه وآله يوم ولادة السيدة زينب عليها السلام؟",
-   "picture": "s2.webp"
-  },
-  {
-   "id": "Ul1JaJtFM0Y",
-   "title": "من الذي سمّى السيدة زينب عليها السلام؟",
-   "picture": "s1.webp"
-  },
-  {
-   "id": "NLbSegs8mgs",
-   "title": "بسملتَ في صلاتك.. لأي سورة؟",
-   "picture": "s3.webp"
-  },
-  {
-   "id": "wJ4-MJ43BZI",
-   "title": "ما الذي يجب في لباس المصلي؟",
-   "picture": "s6.webp"
-  },
-  {
-   "id": "2CI3gz1xPFA",
-   "title": "لماذا يأنس أهل الله بفصل الشتاء؟",
-   "picture": "s5.webp"
-  },
-  {
-   "id": "zIfCAuBQ4eg",
-   "title": "بأي ثياب تقف بين يدي الله؟",
-   "picture": "s4.webp"
-  },
-  {
-   "id": "6KTLKLOfKOk",
-   "title": "ماذا لو سبقت الإمام في تكبيرة الإحرام؟",
-   "picture": "s7.webp"
-  }
- ]
+    "latest":  {
+                   "id":  "oJW4Iz20iR8",
+                   "title":  "مسألة في الصلاة",
+                   "by":  "السيد جعفر الشخص"
+               },
+    "shorts":  [
+                   {
+                       "id":  "NLbSegs8mgs",
+                       "title":  "بسملتَ في صلاتك.. لأي سورة؟",
+                       "picture":  "s3.webp"
+                   },
+                   {
+                       "id":  "wJ4-MJ43BZI",
+                       "title":  "ما الذي يجب في لباس المصلي؟",
+                       "picture":  "s6.webp"
+                   },
+                   {
+                       "id":  "2CI3gz1xPFA",
+                       "title":  "لماذا يأنس أهل الله بفصل الشتاء؟",
+                       "picture":  "s5.webp"
+                   },
+                   {
+                       "id":  "zIfCAuBQ4eg",
+                       "title":  "بأي ثياب تقف بين يدي الله؟",
+                       "picture":  "s4.webp"
+                   },
+                   {
+                       "id":  "6KTLKLOfKOk",
+                       "title":  "ماذا لو سبقت الإمام في تكبيرة الإحرام؟",
+                       "picture":  "s7.webp"
+                   }
+               ]
 }
