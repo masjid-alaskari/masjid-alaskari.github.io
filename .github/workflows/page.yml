@@ -1,0 +1,37 @@
+name: Mosque page
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: page
+jobs:
+  page:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.put.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: up
+        run: node update.mjs
+      - name: Remember the new content
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content.json
+          if ! git diff --cached --quiet; then git commit -m "New on the channel" && git push
+          elif [ $(( $(date +%s) - $(git log -1 --format=%ct) )) -gt 3888000 ]; then git commit --allow-empty -m "Still here" && git push; fi
+      - if: steps.up.outputs.changed == 'true' || github.event_name != 'schedule'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: put
+        if: steps.up.outputs.changed == 'true' || github.event_name != 'schedule'
+        uses: actions/deploy-pages@v5
