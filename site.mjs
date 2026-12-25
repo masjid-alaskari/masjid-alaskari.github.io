@@ -25,7 +25,7 @@ export const used = (c) => [...Object.values(FIXED), 'share.jpg', c.latest.pictu
 export const page = (c, {url = (f) => 'a/' + f, base = ''} = {}) => {
   const L = c.latest, v = Object.fromEntries(Object.entries(FIXED).map(([k, f]) => [k, url(f)]));
   Object.assign(v, {
-    lattice: arch(), go, ig: icons.instagram, wa: icons.whatsapp, clip_wait: 2400,
+    lattice: arch(), go, ig: icons.instagram, tt: icons.tiktok, wa: icons.whatsapp, clip_wait: 2400,
     share: base ? `<meta property="og:url" content="${esc(base)}">\n<meta property="og:image" content="${esc(base)}a/share.jpg">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta name="twitter:card" content="summary_large_image">\n<link rel="canonical" href="${esc(base)}">` : '',
     video_id: L.id, video_title: esc(L.title), video_by: esc(L.by), clip: L.clip ? url(L.clip) : '',
     video_len: L.length ? `<span class="len" dir="ltr">${esc(L.length)}</span>` : '',
